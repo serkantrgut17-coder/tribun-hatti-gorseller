@@ -1,4 +1,4 @@
-"""Tribün Hattı reel üretici: posts.json'daki bir posttan 1080x1920, ~9 sn MP4.
+"""Tribün Hattı reel üretici: posts.json'daki bir posttan 1080x1920, ~9 sn MP4 (özgün, kodla üretilmiş müzikli).
 Kullanım: python3 make_reel.py posts.json <index 0-2> cikti.mp4
 """
 import json, sys, os, glob, subprocess, math
@@ -55,7 +55,7 @@ def build_bg(c1, c2):
     return bg
 
 
-def render(p, out):
+def render(p, out, music):
     c1, c2 = hex2rgb(p.get("renk1", "#0b0f1a")), hex2rgb(p.get("renk2", "#e10600"))
     bg = build_bg(c1, c2)
     probe = ImageDraw.Draw(bg)
@@ -74,9 +74,9 @@ def render(p, out):
     frames = int(DUR * FPS)
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                             "-f", "lavfi", "-t", str(DUR), "-i", "anullsrc=r=44100:cl=stereo",
+                             "-i", music,
                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                             "-c:a", "aac", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+                             "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for i in range(frames):
         t = i / FPS
         img = bg.copy(); d = ImageDraw.Draw(img)
@@ -122,4 +122,10 @@ def render(p, out):
 
 if __name__ == "__main__":
     posts = json.load(open(sys.argv[1], encoding="utf-8"))
-    sys.exit(render(posts[int(sys.argv[2])], sys.argv[3]))
+    idx = int(sys.argv[2])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import make_music, tempfile, datetime
+    var = (datetime.date.today().toordinal() + idx) % 3  # her gün/her reel farklı varyant
+    wav = os.path.join(tempfile.gettempdir(), f"tribun_muzik_{idx}.wav")
+    make_music.make(wav, DUR, var)
+    sys.exit(render(posts[idx], sys.argv[3], wav))
