@@ -1,0 +1,26 @@
+[
+  {
+    "etiket": "Avrupa Ligi",
+    "baslik": "Batum'da olaylı gece: Beşiktaş 2-1 kazandı, 16 taraftar serbest",
+    "ozet": "Maç 25 dakikaya yakın durdu. Olaitan ve Orkun'un golleriyle kazanan Kartal, gözaltına alınan 16 taraftarına da kavuştu.",
+    "renk1": "#1a1a1a",
+    "renk2": "#ffffff",
+    "dosya": "post1_besiktas.png"
+  },
+  {
+    "etiket": "Şampiyonlar Ligi",
+    "baslik": "Emre Belözoğlu tarihe geçti: Fenerbahçe, Shakhtar'ı 1-0 devirdi",
+    "ozet": "Golü Muriqi attı. Fenerbahçe puanını 8'e çıkardı ve Shakhtar'ı yenen ilk Türk takımı oldu.",
+    "renk1": "#0a1f5c",
+    "renk2": "#ffd200",
+    "dosya": "post2_fenerbahce.png"
+  },
+  {
+    "etiket": "Derbi Öncesi",
+    "baslik": "Galatasaray'da Osimhen için kritik 48 saat",
+    "ozet": "Diz ameliyatından sonra dönüş yolundaki Osimhen'in Beşiktaş derbisinde oynayıp oynamayacağı testlerden sonra belli olacak.",
+    "renk1": "#6b0f1a",
+    "renk2": "#fdb912",
+    "dosya": "post3_galatasaray.png"
+  }
+]
