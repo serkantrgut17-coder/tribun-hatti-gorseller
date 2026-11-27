@@ -106,7 +106,7 @@ def make(path, dur=9.0, var=0):
     fade = int(0.8 * SR)
     mix[-fade:] *= np.linspace(1, 0, fade)
     mix[: int(0.02 * SR)] *= np.linspace(0, 1, int(0.02 * SR))
-    mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.65
+    mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.35
     st = np.stack([mix, mix], axis=1)
     data = (st * 32767).astype(np.int16)
     with wave.open(path, "wb") as f:
