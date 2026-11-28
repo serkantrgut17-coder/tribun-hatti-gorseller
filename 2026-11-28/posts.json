@@ -1,0 +1,26 @@
+[
+  {
+    "etiket": "Derbi Öncesi",
+    "baslik": "Dev derbiye geri sayım: Beşiktaş - Galatasaray Pazartesi",
+    "ozet": "Lider Galatasaray 31, üçüncü Beşiktaş 25 puanda. 13. haftanın kapanış maçı 30 Kasım 21.00'de Tüpraş Stadyumu'nda.",
+    "renk1": "#0b0f1a",
+    "renk2": "#e10600",
+    "dosya": "post1_derbi.jpg"
+  },
+  {
+    "etiket": "Süper Lig",
+    "baslik": "Fenerbahçe yarın Erzurumspor karşısında çıkış arıyor",
+    "ozet": "20 puanla 6. sıradaki Fenerbahçe'de Archie Brown dönüyor; Asensio ve Ake sakat, Skriniar ile Semedo kart sınırında.",
+    "renk1": "#0a1f5c",
+    "renk2": "#ffd200",
+    "dosya": "post2_fenerbahce.jpg"
+  },
+  {
+    "etiket": "Süper Lig",
+    "baslik": "Trabzonspor'da rota Göztepe deplasmanı",
+    "ozet": "Sofya'da son dakikalarda gelen galibiyetin ardından Thomas Reis'in ekibi, Pazartesi oynanacak İzmir maçının hazırlıklarına başladı.",
+    "renk1": "#5c1a33",
+    "renk2": "#5ab4e5",
+    "dosya": "post3_trabzonspor.jpg"
+  }
+]
