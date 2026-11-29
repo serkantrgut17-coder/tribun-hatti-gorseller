@@ -1,0 +1,16 @@
+{
+  "tarih": "28 Kasım",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Samsunspor", "dep": "Gençlerbirliği", "skor": "3-1"},
+      {"ev": "Gaziantep FK", "dep": "Amedspor", "skor": "1-2", "not": "Gift Orban 2 gol"},
+      {"ev": "Çorum FK", "dep": "Kocaelispor", "skor": "0-1", "not": "Agyei penaltıdan"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Leeds", "dep": "Coventry", "skor": "3-0", "top": [55, 45], "sut": [19, 7], "isabet": [6, 3]},
+      {"ev": "Man United", "dep": "Brentford", "skor": "0-4", "top": [59, 41], "sut": [24, 12], "isabet": [6, 5]},
+      {"ev": "Ipswich", "dep": "Aston Villa", "skor": "2-2", "top": [33, 67], "sut": [11, 15], "isabet": [5, 8]}
+    ]}
+  ],
+  "gunun_istatistigi": ["MAN UNITED 24 ŞUT ÇEKTİ", "AMA EVİNDE BRENTFORD'A 4-0 YENİLDİ"]
+}
