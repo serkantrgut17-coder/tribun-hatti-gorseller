@@ -1,0 +1,26 @@
+[
+  {
+    "etiket": "Süper Lig",
+    "baslik": "Gift Orban'dan 4 dakikada 2 gol: Amedspor Gaziantep'te kazandı",
+    "ozet": "Amedspor, Gaziantep FK'yı 2-1 yenerek puanını 26'ya çıkardı. Ev sahibi üst üste 8. lig yenilgisini aldı.",
+    "renk1": "#0b0f1a",
+    "renk2": "#e10600",
+    "dosya": "post1_amedspor.jpg"
+  },
+  {
+    "etiket": "Transfer",
+    "baslik": "Beşiktaş'ta Joe Willock planı: Ocak için harekete geçiliyor",
+    "ozet": "İddiaya göre Kartal, Newcastle'ın 27 yaşındaki orta sahası için Aralık ortasında temasları hızlandıracak.",
+    "renk1": "#1a1a1a",
+    "renk2": "#ffffff",
+    "dosya": "post2_besiktas.jpg"
+  },
+  {
+    "etiket": "Transfer",
+    "baslik": "Trabzonspor, Arda Okan Kurtulan'da geri adım attı",
+    "ozet": "Fanatik'in haberine göre bonservis beklentisi engel oldu. Göztepe'nin genç oyuncusunu dört büyükler izliyor.",
+    "renk1": "#5c1a33",
+    "renk2": "#5ab4e5",
+    "dosya": "post3_trabzonspor.jpg"
+  }
+]
