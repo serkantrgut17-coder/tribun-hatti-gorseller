@@ -41,6 +41,7 @@ def layer_paste(img, lay, x, y, a):
 
 
 def match_card(m, col, stats):
+    stats = stats and all(k in m for k in ("top", "sut", "isabet"))
     h = 300 if stats else 200
     lay = Image.new("RGBA", (W - 120, h), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     d.rounded_rectangle([0, 0, W - 121, h - 1], radius=24, fill=(255, 255, 255, 245))
@@ -87,7 +88,7 @@ def render(data, out, music, dur):
     fbadge = F(IX, 44); fl = F(ANTON, 110)
     for i in range(int(dur * FPS)):
         t = i / FPS; img = bg.copy(); d = ImageDraw.Draw(img)
-        tag = f"DÜNÜN MAÇLARI • {tr_upper(data['tarih'])}"
+        tag = data.get("etiket") or f"DÜNÜN MAÇLARI • {tr_upper(data['tarih'])}"
         tw = d.textlength(tag, font=fbadge)
         d.rounded_rectangle([60, 190, 60 + tw + 64, 270], radius=14, fill=RED); d.text((92, 202), tag, font=fbadge, fill="white")
         si = int(t // SCENE)
