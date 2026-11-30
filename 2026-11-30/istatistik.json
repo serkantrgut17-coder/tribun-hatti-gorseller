@@ -1,0 +1,13 @@
+{
+  "tarih": "29 Kasım",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Fenerbahçe", "dep": "Erzurumspor", "skor": "3-0", "top": [71, 29], "sut": [19, 3], "isabet": [10, 0]},
+      {"ev": "Eyüpspor", "dep": "Başakşehir", "skor": "1-5", "top": [45, 55], "sut": [5, 9], "isabet": [2, 6]}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Arsenal", "dep": "Man City", "skor": "2-2", "not": "Timber 83'te eşitledi"}
+    ]}
+  ],
+  "gunun_istatistigi": ["FENERBAHÇE 19 ŞUT ÇEKTİ", "ERZURUMSPOR'UN İSABETLİ ŞUTU: 0"]
+}
