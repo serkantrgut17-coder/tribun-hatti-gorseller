@@ -1,0 +1,10 @@
+{
+  "tarih": "30 Kasım",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Beşiktaş", "dep": "Galatasaray", "skor": "1-1", "not": "Barış Alper 17', Vlahovic 31'"},
+      {"ev": "Göztepe", "dep": "Trabzonspor", "skor": "0-1", "not": "Muçi 47'"}
+    ]}
+  ],
+  "gunun_istatistigi": ["TRABZONSPOR ÜST ÜSTE", "8. GALİBİYETİNİ ALDI"]
+}

@@ -1,0 +1,11 @@
+{
+  "etiket": "TAHMİN • 2 ARALIK ÇARŞAMBA",
+  "baslik": ["PREMİER LİG'DE", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "Hull City", "dep": "N. Forest", "saat": "22:30", "ihtimal": [43.5, 26.8, 29.7], "ev_renk": "#f5a12d", "dep_renk": "#dd0000"},
+    {"ev": "Aston Villa", "dep": "Everton", "saat": "23:15", "ihtimal": [49.4, 25.5, 25.1], "ev_renk": "#670e36", "dep_renk": "#003399"},
+    {"ev": "Bournemouth", "dep": "Brighton", "saat": "23:15", "ihtimal": [44.8, 26.8, 28.4], "ev_renk": "#da291c", "dep_renk": "#0057b8"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: Opta süper bilgisayarı"
+}
