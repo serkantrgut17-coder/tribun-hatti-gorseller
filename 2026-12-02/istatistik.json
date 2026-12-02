@@ -1,0 +1,9 @@
+{
+  "tarih": "1 Aralık",
+  "ligler": [
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Coventry", "dep": "Ipswich", "skor": "2-0", "top": [46, 54], "sut": [21, 13], "isabet": [8, 2]}
+    ]}
+  ],
+  "gunun_istatistigi": ["COVENTRY 21 ŞUT, 8 İSABET", "IPSWICH'İN İSABETLİ ŞUTU: 2"]
+}
