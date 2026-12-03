@@ -1,0 +1,11 @@
+{
+  "tarih": "2 Aralık",
+  "ligler": [
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Newcastle", "dep": "Man United", "skor": "2-1", "top": [40, 60], "sut": [12, 13], "isabet": [5, 3]},
+      {"ev": "Man City", "dep": "Leeds", "skor": "2-0", "top": [51, 49], "sut": [11, 9], "isabet": [3, 1]},
+      {"ev": "Brentford", "dep": "Arsenal", "skor": "1-1", "not": "Ouattara 88'te eşitledi"}
+    ]}
+  ],
+  "gunun_istatistigi": ["MAN UNITED %60 TOPLA OYNADI", "AMA NEWCASTLE'A 2-1 YENİLDİ"]
+}
