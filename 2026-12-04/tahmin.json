@@ -1,0 +1,11 @@
+{
+  "etiket": "TAHMİN • 5 ARALIK CUMARTESİ",
+  "baslik": ["YARIN PREMİER LİG'DE", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "Chelsea", "dep": "Liverpool", "saat": "15:30", "ihtimal": [28, 25, 47], "ev_renk": "#034694", "dep_renk": "#c8102e"},
+    {"ev": "Man United", "dep": "Coventry", "saat": "18:00", "ihtimal": [63, 21, 16], "ev_renk": "#da291c", "dep_renk": "#59b6e3"},
+    {"ev": "Brentford", "dep": "Man City", "saat": "23:00", "ihtimal": [29, 24, 47], "ev_renk": "#e30613", "dep_renk": "#6cabdd"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: OG.com tahmin piyasası (3 Aralık)"
+}
