@@ -1,0 +1,11 @@
+{
+  "etiket": "TAHMİN • 5-6 ARALIK",
+  "baslik": ["PREMİER LİG'DE", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "Brentford", "dep": "Man City", "saat": "Bugün 23:00", "ihtimal": [23.4, 21.6, 54.9], "ev_renk": "#e30613", "dep_renk": "#6cabdd"},
+    {"ev": "Everton", "dep": "Fulham", "saat": "Pazar 17:00", "ihtimal": [42.5, 25.8, 31.7], "ev_renk": "#003399", "dep_renk": "#cccccc"},
+    {"ev": "Tottenham", "dep": "Arsenal", "saat": "Pazar 19:30", "ihtimal": [21.9, 23.4, 54.7], "ev_renk": "#d9d9e3", "dep_renk": "#ef0107"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: Stats Insider modeli (10.000 simülasyon)"
+}
