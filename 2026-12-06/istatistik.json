@@ -1,0 +1,15 @@
+{
+  "tarih": "5 Aralık",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Başakşehir", "dep": "Fenerbahçe", "skor": "2-2", "not": "Nene 87'de eşitledi"},
+      {"ev": "Konyaspor", "dep": "Gaziantep FK", "skor": "2-0", "not": "Muleka ve Emir Bars"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Chelsea", "dep": "Liverpool", "skor": "3-0", "top": [54, 46], "sut": [23, 9], "isabet": [10, 2]},
+      {"ev": "Man United", "dep": "Coventry", "skor": "3-1", "not": "Cunha 2 gol"},
+      {"ev": "Brentford", "dep": "Man City", "skor": "1-1", "top": [54, 46], "sut": [14, 17], "isabet": [4, 7]}
+    ]}
+  ],
+  "gunun_istatistigi": ["CHELSEA 23 ŞUT ÇEKTİ", "LIVERPOOL'UN İSABETİ SADECE 2"]
+}
