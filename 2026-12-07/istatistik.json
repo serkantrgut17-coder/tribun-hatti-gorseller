@@ -1,0 +1,15 @@
+{
+  "tarih": "6 Aralık",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Beşiktaş", "dep": "Samsunspor", "skor": "6-2", "not": "Miretti hat-trick yaptı"},
+      {"ev": "Trabzonspor", "dep": "Çorum FK", "skor": "3-0", "not": "Ligde üst üste 9. galibiyet"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Tottenham", "dep": "Arsenal", "skor": "1-1", "top": [39, 61], "sut": [13, 10], "isabet": [4, 4]},
+      {"ev": "Newcastle", "dep": "Sunderland", "skor": "0-1", "not": "Hume penaltıdan, derbi Sunderland'in"},
+      {"ev": "Everton", "dep": "Fulham", "skor": "2-2", "not": "Everton 20 şut çekti"}
+    ]}
+  ],
+  "gunun_istatistigi": ["BEŞİKTAŞ 70. DAKİKADAN SONRA", "TAM 5 GOL ATTI"]
+}
