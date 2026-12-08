@@ -1,0 +1,12 @@
+{
+  "etiket": "TAHMİN • 8-9 ARALIK",
+  "baslik": ["AVRUPA DEVLERİ", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "AEK", "dep": "Galatasaray", "saat": "Bugün 23:00", "ihtimal": [37.6, 25.5, 36.9], "ev_renk": "#f5c400", "dep_renk": "#a90432"},
+    {"ev": "Barcelona", "dep": "Man City", "saat": "Bugün 23:00", "ihtimal": [46.2, 22.0, 31.8], "ev_renk": "#a50044", "dep_renk": "#6cabdd"},
+    {"ev": "LASK", "dep": "Fenerbahçe", "saat": "Yarın 23:00", "ihtimal": [34.8, 25.1, 40.1], "ev_renk": "#d9d9d9", "dep_renk": "#ffd200"},
+    {"ev": "Arsenal", "dep": "Real Madrid", "saat": "Yarın 23:00", "ihtimal": [43.0, 24.3, 32.7], "ev_renk": "#ef0107", "dep_renk": "#e8e8e8"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: Opta süper bilgisayarı"
+}
