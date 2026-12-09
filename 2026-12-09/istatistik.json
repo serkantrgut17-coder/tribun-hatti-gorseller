@@ -1,0 +1,11 @@
+{
+  "tarih": "8 Aralık",
+  "ligler": [
+    {"ad": "Şampiyonlar Ligi", "renk": "#1e4fd8", "maclar": [
+      {"ev": "AEK", "dep": "Galatasaray", "skor": "3-3", "not": "Barış Alper 2 gol, Zini 90'da eşitledi"},
+      {"ev": "Bayern", "dep": "Slavia Prag", "skor": "3-5", "not": "Jurasek ve Kubiak 2'şer gol"},
+      {"ev": "Barcelona", "dep": "Man City", "skor": "2-1", "not": "Fermin ve Raphinha attı"}
+    ]}
+  ],
+  "gunun_istatistigi": ["SLAVIA PRAG MÜNİH'TE", "BAYERN'E 5 GOL ATTI"]
+}
