@@ -1,0 +1,10 @@
+{
+  "tarih": "9 Aralık",
+  "ligler": [
+    {"ad": "Şampiyonlar Ligi", "renk": "#1e4fd8", "maclar": [
+      {"ev": "LASK", "dep": "Fenerbahçe", "skor": "2-2", "top": [45, 55], "sut": [14, 14], "isabet": [6, 5]},
+      {"ev": "Arsenal", "dep": "Real Madrid", "skor": "2-4", "not": "Real, Londra'da 4 gol attı"}
+    ]}
+  ],
+  "gunun_istatistigi": ["FENERBAHÇE LİNZ'DE İKİ KEZ", "ÖNE GEÇTİ, LASK İKİ KEZ DÖNDÜ"]
+}
