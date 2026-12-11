@@ -1,0 +1,12 @@
+{
+  "tarih": "10 Aralık",
+  "ligler": [
+    {"ad": "Avrupa Ligi", "renk": "#f36c21", "maclar": [
+      {"ev": "Leverkusen", "dep": "Beşiktaş", "skor": "4-0", "not": "Quansah son 5 dakikada 2 gol"}
+    ]},
+    {"ad": "Konferans Ligi", "renk": "#19a463", "maclar": [
+      {"ev": "Trabzonspor", "dep": "Jablonec", "skor": "2-0", "not": "Onuachu ve Fabinho (pen.) attı"}
+    ]}
+  ],
+  "gunun_istatistigi": ["TRABZONSPOR 12 PUANA ÇIKTI,", "İLK 24'Ü GARANTİLEDİ"]
+}

@@ -1,0 +1,12 @@
+{
+  "etiket": "TAHMİN • 12 ARALIK CUMARTESİ",
+  "baslik": ["PREMİER LİG'DE", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "Man City", "dep": "Chelsea", "saat": "Yarın 20:30", "ihtimal": [56.6, 22.5, 20.9], "ev_renk": "#6cabdd", "dep_renk": "#034694"},
+    {"ev": "Liverpool", "dep": "Leeds", "saat": "Yarın 18:00", "ihtimal": [54.4, 23.4, 22.2], "ev_renk": "#c8102e", "dep_renk": "#ffcd00"},
+    {"ev": "Fulham", "dep": "Brentford", "saat": "Yarın 18:00", "ihtimal": [37.1, 26.4, 36.5], "ev_renk": "#e8e8e8", "dep_renk": "#e30613"},
+    {"ev": "Ipswich", "dep": "Newcastle", "saat": "Yarın 18:00", "ihtimal": [34.5, 25.8, 39.7], "ev_renk": "#0044a9", "dep_renk": "#bdbdbd"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: Opta süper bilgisayarı"
+}
