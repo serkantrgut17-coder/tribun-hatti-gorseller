@@ -1,0 +1,12 @@
+{
+  "etiket": "TAHMİN • 13 ARALIK PAZAR",
+  "baslik": ["PREMİER LİG'DE", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "Arsenal", "dep": "Bournemouth", "saat": "Yarın 17:00", "ihtimal": [62.4, 19.9, 17.7], "ev_renk": "#ef0107", "dep_renk": "#da291c"},
+    {"ev": "Brighton", "dep": "Everton", "saat": "Yarın 17:00", "ihtimal": [55.4, 23.0, 21.6], "ev_renk": "#0057b8", "dep_renk": "#003399"},
+    {"ev": "Coventry", "dep": "Aston Villa", "saat": "Yarın 19:30", "ihtimal": [32.0, 25.3, 42.7], "ev_renk": "#6cb4e4", "dep_renk": "#670e36"},
+    {"ev": "Crystal Palace", "dep": "Man United", "saat": "Yarın 22:00", "ihtimal": [39.2, 26.6, 34.2], "ev_renk": "#1b458f", "dep_renk": "#da291c"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: Opta süper bilgisayarı"
+}
