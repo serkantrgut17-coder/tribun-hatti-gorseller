@@ -1,0 +1,16 @@
+{
+  "tarih": "12 Aralık",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Eyüpspor", "dep": "Galatasaray", "skor": "0-4", "not": "%75 topla oynama, 30 şut"},
+      {"ev": "Alanyaspor", "dep": "Samsunspor", "skor": "1-2", "not": "Sekongo 31', Bayo 45'"},
+      {"ev": "Erzurumspor", "dep": "Kasımpaşa", "skor": "0-1", "not": "Kasımpaşa deplasmanda kazandı"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Man City", "dep": "Chelsea", "skor": "3-3", "not": "Colwill'in kendi kalesine golüyle 3-3"},
+      {"ev": "Ipswich", "dep": "Newcastle", "skor": "0-3", "not": "Fernandez-Pardo 2 gol"},
+      {"ev": "Liverpool", "dep": "Leeds", "skor": "0-0", "not": "Anfield'da gol yok"}
+    ]}
+  ],
+  "gunun_istatistigi": ["GALATASARAY 30 ŞUT ÇEKTİ", "EYÜPSPOR SADECE 2 ŞUT ATABİLDİ"]
+}
