@@ -1,0 +1,15 @@
+{
+  "tarih": "13 Aralık",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Fenerbahçe", "dep": "Trabzonspor", "skor": "3-1", "not": "Skriniar, Muriqi, Greenwood"},
+      {"ev": "Göztepe", "dep": "Konyaspor", "skor": "3-1", "not": "Juan 2 gol"},
+      {"ev": "Rizespor", "dep": "Başakşehir", "skor": "2-0", "not": "Rizespor evinde kazandı"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Arsenal", "dep": "Bournemouth", "skor": "4-1", "not": "Ødegaard 2 gol"},
+      {"ev": "Crystal Palace", "dep": "Man United", "skor": "2-1", "not": "Mateta 2 gol"}
+    ]}
+  ],
+  "gunun_istatistigi": ["FENERBAHÇE, TRABZONSPOR'UN", "9 MAÇLIK GALİBİYET SERİSİNİ BİTİRDİ"]
+}
