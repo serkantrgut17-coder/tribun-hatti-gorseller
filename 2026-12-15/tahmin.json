@@ -1,0 +1,11 @@
+{
+  "etiket": "TAHMİN • 19-20 ARALIK HAFTA SONU",
+  "baslik": ["HAFTA SONU", "KİM KAZANIR?"],
+  "maclar": [
+    {"ev": "Man City", "dep": "Hull City", "saat": "Cmt 18:00", "ihtimal": [74, 17, 9], "ev_renk": "#6cabdd", "dep_renk": "#f5a12d"},
+    {"ev": "Liverpool", "dep": "Tottenham", "saat": "Cmt 20:30", "ihtimal": [47, 26, 26], "ev_renk": "#c8102e", "dep_renk": "#132257"},
+    {"ev": "Arsenal", "dep": "Man United", "saat": "Paz 19:30", "ihtimal": [66, 20, 14], "ev_renk": "#ef0107", "dep_renk": "#da291c"}
+  ],
+  "soru": "Skor tahminini yorumlara yaz!",
+  "kaynak": "Kazanma ihtimalleri: StatsUltra simülasyon modeli"
+}

@@ -1,0 +1,12 @@
+{
+  "tarih": "14 Aralık",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Gaziantep FK", "dep": "Beşiktaş", "skor": "1-3", "not": "Oh 2 gol, Vlahović"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Hull City", "dep": "Tottenham", "skor": "2-0", "not": "Kinsky (k.k.), McBurnie (pen.)"}
+    ]}
+  ],
+  "gunun_istatistigi": ["OH HYEON-GYU YEDEKTEN GİRDİ", "BEŞİKTAŞ'A 2 GOLLE 3 PUAN GETİRDİ"]
+}
