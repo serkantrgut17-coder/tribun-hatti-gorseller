@@ -1,0 +1,17 @@
+{
+  "tarih": "12-14 Aralık",
+  "etiket": "SON MAÇLAR • 15. HAFTA",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Eyüpspor", "dep": "Galatasaray", "skor": "0-4", "not": "%75 topla oynama, 30 şut"},
+      {"ev": "Fenerbahçe", "dep": "Trabzonspor", "skor": "3-1", "not": "Skriniar, Muriqi, Greenwood"},
+      {"ev": "Gaziantep FK", "dep": "Beşiktaş", "skor": "1-3", "not": "Oh 2 gol, Vlahović"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Man City", "dep": "Chelsea", "skor": "3-3", "not": "Colwill'in kendi kalesine golüyle 3-3"},
+      {"ev": "Crystal Palace", "dep": "Man United", "skor": "2-1", "not": "Mateta 2 gol"},
+      {"ev": "Hull City", "dep": "Tottenham", "skor": "2-0", "not": "Kinsky (k.k.), McBurnie (pen.)"}
+    ]}
+  ],
+  "gunun_istatistigi": ["GALATASARAY 38 PUANLA ZİRVEDE", "TRABZONSPOR İLE FARK 4 PUAN"]
+}
