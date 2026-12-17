@@ -1,0 +1,17 @@
+{
+  "tarih": "12-13 Aralık",
+  "etiket": "SON MAÇLAR • 12-13 ARALIK",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Çorum FK", "dep": "Amedspor", "skor": "0-4", "not": "Amedspor 30 puanla 4. sırada"},
+      {"ev": "Göztepe", "dep": "Konyaspor", "skor": "3-1"},
+      {"ev": "Çaykur Rizespor", "dep": "Başakşehir", "skor": "2-0"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Liverpool", "dep": "Leeds", "skor": "0-0", "not": "Liverpool zirvenin 5 puan gerisinde"},
+      {"ev": "Ipswich", "dep": "Newcastle", "skor": "0-3", "not": "Fernandez-Pardo 2 gol"},
+      {"ev": "Fulham", "dep": "Brentford", "skor": "0-2", "not": "Brentford 4. sıraya yükseldi"}
+    ]}
+  ],
+  "gunun_istatistigi": ["AMEDSPOR ÇORUM'DA 4-0 KAZANDI", "30 PUANLA 4. SIRAYA YERLEŞTİ"]
+}
