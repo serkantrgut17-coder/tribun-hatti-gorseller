@@ -1,0 +1,17 @@
+{
+  "tarih": "12-14 Aralık",
+  "etiket": "SON MAÇLAR • 15. HAFTA",
+  "ligler": [
+    {"ad": "Süper Lig", "renk": "#e30a17", "maclar": [
+      {"ev": "Erzurumspor", "dep": "Kasımpaşa", "skor": "0-1", "not": "Kasımpaşa 27 puana çıktı"},
+      {"ev": "Kocaelispor", "dep": "Gençlerbirliği", "skor": "2-1"},
+      {"ev": "Alanyaspor", "dep": "Samsunspor", "skor": "1-2"}
+    ]},
+    {"ad": "Premier Lig", "renk": "#7b2cbf", "maclar": [
+      {"ev": "Coventry", "dep": "Aston Villa", "skor": "0-6", "not": "Nicolas Jackson hat-trick"},
+      {"ev": "Arsenal", "dep": "Bournemouth", "skor": "4-1", "not": "Ödegaard 2 gol"},
+      {"ev": "Brighton", "dep": "Everton", "skor": "2-1"}
+    ]}
+  ],
+  "gunun_istatistigi": ["ASTON VILLA COVENTRY'DE 6-0 KAZANDI", "NICOLAS JACKSON HAT-TRICK YAPTI"]
+}
